@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.CHARIF_ | SYSTEM_DEPLOYMENT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-top: 50px;
+            align-items: start;
+        }
+        @media (max-width: 768px) {
+            .about-section {
+                grid-template-columns: 1fr;
+            }
+        }
+        .narrative-box {
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid var(--neon-green-dim);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            position: relative;
+        }
+        .narrative-box::before {
+            content: '';
+            position: absolute;
+            top: -1px;
+            left: -1px;
+            width: 20px;
+            height: 20px;
+            border-top: 2px solid var(--neon-green);
+            border-left: 2px solid var(--neon-green);
+        }
+        .narrative-box::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            right: -1px;
+            width: 20px;
+            height: 20px;
+            border-bottom: 2px solid var(--neon-green);
+            border-right: 2px solid var(--neon-green);
+        }
+        .narrative-box p {
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+        }
+        .narrative-box p strong {
+            color: var(--text-primary);
+        }
+        .narrative-box ul {
+            list-style-type: square;
+            margin-left: 20px;
+            margin-bottom: 15px;
+            color: var(--neon-green);
+        }
+        .narrative-box li {
+            margin-bottom: 5px;
+        }
+        .narrative-box li span {
+            color: var(--text-secondary);
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+            border-left: 2px solid var(--neon-green-dim);
+        }
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+            padding: 20px;
+            background: rgba(10, 10, 10, 0.5);
+            border: 1px solid #222;
+            border-radius: var(--border-radius);
+            transition: all 0.3s;
+        }
+        .timeline-item:hover {
+            border-color: var(--neon-green-dim);
+            background: rgba(57, 255, 20, 0.05);
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -37px;
+            top: 25px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--bg-color);
+            border: 2px solid var(--neon-green);
+            box-shadow: 0 0 10px var(--neon-green);
+            transition: all 0.3s;
+        }
+        .timeline-item:hover::before {
+            background: var(--neon-green);
+            box-shadow: 0 0 20px var(--neon-green);
+        }
+        .date-badge {
+            display: inline-block;
+            background: var(--neon-green-dim);
+            color: var(--neon-green);
+            padding: 2px 8px;
+            border-radius: 2px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+            border: 1px solid var(--neon-green);
+        }
+        .timeline-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+        }
+        .timeline-item h4 {
+            font-size: 1rem;
+            color: var(--neon-green);
+            margin-bottom: 10px;
+        }
+        .timeline-item p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-family: var(--font-sans);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">O.Charif_</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container reveal">
+        <h1 class="glitch" data-text="SYSTEM_DEPLOYMENT">SYSTEM_DEPLOYMENT</h1>
+        <p style="color: var(--neon-green); margin-bottom: 30px;">> Executing about.exe...</p>
+        
+        <div class="about-section">
+            <div class="narrative-box">
+                <h2 style="margin-bottom: 20px; font-size: 1.5rem;">> À PROPOS DE MOI</h2>
+                <p>Je suis un étudiant de 21 ans en cycle d'ingénierie informatique, spécialisé en cybersécurité.</p>
+                <p><strong>Mon parcours :</strong> Une solide formation en mathématiques, informatique et systèmes. Il a débuté en MIP (Mathématiques, Informatique, Physique), ce qui m'a permis d'acquérir une forte capacité d'analyse, puis s'est poursuivi avec un DUT en Génie Informatique, avant d'intégrer un cycle d'ingénieur en cybersécurité.</p>
+                <p>Je suis particulièrement intéressé par :</p>
+                <ul>
+                    <li><span>La cybersécurité offensive (Red Team)</span></li>
+                    <li><span>La cybersécurité défensive (Blue Team)</span></li>
+                    <li><span>Les tests d'intrusion et l'analyse de vulnérabilités</span></li>
+                </ul>
+                <p>J'ai acquis une expérience concrète à travers des projets académiques et des stages, notamment une simulation complète d'attaque Red Team sur une entreprise virtuelle, couvrant toutes les étapes d'un cyberattaque réel.</p>
+                <p>Curieux, rigoureux et motivé, je cherche constamment à améliorer mes compétences et à suivre les évolutions du domaine. Mon objectif est de devenir expert en pentesting et simulation d'attaques avancées, avec un intérêt particulier pour <strong>l'intégration de l'IA en cybersécurité</strong>.</p>
+            </div>
+            
+            <div class="timeline-box">
+                <h2 style="margin-bottom: 30px; font-size: 1.5rem;">> FORMATION_LOG</h2>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <span class="date-badge">[2025 - Présent]</span>
+                        <h3>Cycle d'Ingénieur – Informatique (Cybersécurité)</h3>
+                        <h4>HESTIM, Casablanca</h4>
+                        <p>Spécialisation en cybersécurité. Axes : sécurité des systèmes, réseaux, offensive & défensive.</p>
+                    </div>
+                    <div class="timeline-item reveal" style="transition-delay: 0.2s;">
+                        <span class="date-badge">[2023 - 2025]</span>
+                        <h3>DUT – Génie Informatique</h3>
+                        <h4>EST Casablanca</h4>
+                        <p>Soft/Network development. Développement logiciel, bases de données, systèmes et réseaux.</p>
+                    </div>
+                    <div class="timeline-item reveal" style="transition-delay: 0.4s;">
+                        <span class="date-badge">[2022 - 2023]</span>
+                        <h3>MIP (Mathématiques, Informatique, Physique)</h3>
+                        <h4>FST Beni Mellal</h4>
+                        <p>Strong analytical base. Formation scientifique avec forte base analytique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

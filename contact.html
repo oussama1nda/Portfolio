@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.CHARIF_ | ENCRYPTED_TRANSMISSION (Contact)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-top: 50px;
+        }
+        @media(max-width: 768px) {
+            .contact-section { grid-template-columns: 1fr; }
+        }
+
+        .terminal-form {
+            background: rgba(5, 5, 5, 0.9);
+            border: 1px solid #333;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+        }
+        .terminal-form::before {
+            content: 'sys.send_message()';
+            display: block;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+            border-bottom: 1px dashed #333;
+            padding-bottom: 10px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+        .input-group label {
+            display: block;
+            color: var(--neon-green);
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+        .input-group input, .input-group textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #444;
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 1rem;
+            padding: 10px 0;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .input-group input:focus, .input-group textarea:focus {
+            border-bottom-color: var(--neon-green);
+        }
+        .input-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn-submit {
+            background: transparent;
+            color: var(--neon-green);
+            border: 1px solid var(--neon-green);
+            padding: 12px 20px;
+            font-family: var(--font-mono);
+            font-size: 1rem;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+            margin-top: 10px;
+        }
+        .btn-submit:hover {
+            background: var(--neon-green);
+            color: #000;
+            box-shadow: 0 0 15px var(--neon-green);
+        }
+
+        .metadata-box {
+            background: rgba(10, 10, 10, 0.6);
+            border: 1px solid var(--neon-green-dim);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .metadata-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        .metadata-icon {
+            color: var(--neon-green);
+            font-size: 1.2rem;
+            margin-top: 2px;
+            text-shadow: 0 0 5px var(--neon-green-dim);
+        }
+        .metadata-content h4 {
+            color: #777;
+            font-size: 0.8rem;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+        .metadata-content p {
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+        .metadata-content .glow-text {
+            color: var(--neon-green);
+            text-shadow: 0 0 5px rgba(57, 255, 20, 0.4);
+        }
+
+        .lang-sys {
+            margin-top: 20px;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+        .lang-pills {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+        .lang-pill {
+            background: #111;
+            border: 1px dotted #555;
+            padding: 5px 10px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .lang-pill span {
+            color: var(--neon-green);
+            margin-left: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">O.Charif_</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container reveal">
+        <h1 class="glitch" data-text="ENCRYPTED_TRANSMISSION">ENCRYPTED_TRANSMISSION</h1>
+        <p style="color: var(--neon-green); margin-bottom: 30px;">> Establishing secure handshake protocol...</p>
+        
+        <div class="contact-section">
+            
+            <div class="terminal-form reveal">
+                <form action="https://formsubmit.co/ocharif59@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="Nouveau contact depuis le Portfolio (Encrypted Transmission)">
+                    <div class="input-group">
+                        <label>> user.name</label>
+                        <input type="text" name="name" required placeholder="Enter your identity...">
+                    </div>
+                    <div class="input-group">
+                        <label>> user.email</label>
+                        <input type="email" name="email" required placeholder="Enter reply address...">
+                    </div>
+                    <div class="input-group">
+                        <label>> payload.data</label>
+                        <textarea name="message" required placeholder="Encrypting message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">[EXECUTE CONTACT]</button>
+                </form>
+            </div>
+
+            <div class="metadata-box reveal" style="transition-delay: 0.2s;">
+                <h3 style="color: var(--neon-green); border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px;">> SYSTEM_METADATA</h3>
+                
+                <div class="metadata-item">
+                    <div class="metadata-icon">📧</div>
+                    <div class="metadata-content">
+                        <h4>target_email</h4>
+                        <p class="glow-text">ocharif59@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="metadata-item">
+                    <div class="metadata-icon">📱</div>
+                    <div class="metadata-content">
+                        <h4>target_phone</h4>
+                        <p class="glow-text">0716567502</p>
+                    </div>
+                </div>
+
+                <div class="metadata-item">
+                    <div class="metadata-icon">📍</div>
+                    <div class="metadata-content">
+                        <h4>target_location</h4>
+                        <p>Casablanca, Morocco</p>
+                    </div>
+                </div>
+
+                <div class="lang-sys">
+                    <h4 style="color: #777; font-size: 0.8rem; margin-bottom: 5px; text-transform: uppercase;">lang._modules_installed</h4>
+                    <div class="lang-pills">
+                        <div class="lang-pill">Arabe <span>[Courant]</span></div>
+                        <div class="lang-pill">Français <span>[Courant]</span></div>
+                        <div class="lang-pill">Anglais <span>[Très bon niveau]</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

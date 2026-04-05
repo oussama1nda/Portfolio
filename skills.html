@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.CHARIF_ | TOOLSET_STATUS (Skills)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        @media(min-width: 900px) {
+            .skills-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .section-header {
+            font-size: 1.3rem;
+            color: var(--text-primary);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Console Interface for CyberSecurity */
+        .cyber-console {
+            background: #050505;
+            border: 1px solid #333;
+            border-top: 25px solid #222;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            min-height: 200px;
+        }
+        .cyber-console::before {
+            content: 'root@ocharif:~#';
+            position: absolute;
+            top: -20px;
+            left: 10px;
+            color: #888;
+            font-size: 0.8rem;
+        }
+        .console-line {
+            margin-bottom: 15px;
+        }
+        .prompt { color: var(--neon-green); }
+        .command { color: #fff; }
+        .output { 
+            color: var(--text-secondary); 
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-top: 10px;
+            padding-left: 15px;
+            border-left: 1px solid #333;
+        }
+        .output-item {
+            position: relative;
+            padding-left: 20px;
+        }
+        .output-item::before {
+            content: '[*]';
+            position: absolute;
+            left: 0;
+            color: #00ffff;
+        }
+
+        /* Glowing Language Icons */
+        .lang-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .lang-icon {
+            background: #0a0a0a;
+            border: 1px solid var(--neon-green-dim);
+            color: var(--text-primary);
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            min-width: 100px;
+        }
+        .lang-icon:hover {
+            background: rgba(57, 255, 20, 0.1);
+            color: var(--neon-green);
+            box-shadow: 0 0 15px var(--neon-green), inset 0 0 10px var(--neon-green);
+            border-color: var(--neon-green);
+            transform: scale(1.05);
+        }
+
+        /* Visual Cards for Web & SysAdmin */
+        .sys-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+        }
+        .sys-card {
+            background: rgba(15, 15, 15, 0.8);
+            border: 1px dashed #444;
+            padding: 15px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .sys-card:hover {
+            border-style: solid;
+            border-color: #00ffff;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+        }
+        .sys-card span {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        /* Soft Skills Grid */
+        .soft-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .soft-item {
+            background: #111;
+            padding: 12px;
+            border-left: 3px solid #ff00ff;
+            font-size: 0.9rem;
+            color: #ddd;
+            transition: transform 0.2s;
+        }
+        .soft-item:hover {
+            transform: translateX(5px);
+            background: #1a1a1a;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">O.Charif_</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html" class="active">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container reveal">
+        <h1 class="glitch" data-text="TOOLSET_STATUS">TOOLSET_STATUS</h1>
+        <p style="color: var(--neon-green); margin-bottom: 20px;">> Running hardware & software diagnostics...</p>
+        
+        <div class="skills-container">
+            
+            <!-- Cybersécurité Console -->
+            <div class="skill-category reveal">
+                <div class="section-header">
+                    <span style="color: #00ffff;">>_</span> Cybersécurité
+                </div>
+                <div class="cyber-console">
+                    <div class="console-line">
+                        <span class="prompt">root@ocharif:~#</span> <span class="command">./scan_capabilities.sh --target=cyber</span>
+                    </div>
+                    <div class="output">
+                        <div class="output-item">Tests d'intrusion (Pentesting)</div>
+                        <div class="output-item">Analyse de vulnérabilités</div>
+                        <div class="output-item">Red Team Operations</div>
+                        <div class="output-item">Sécurité réseau</div>
+                    </div>
+                    <div class="console-line" style="margin-top: 20px;">
+                        <span class="prompt">root@ocharif:~#</span> <span class="command blink-caret" style="border-right: 8px solid var(--neon-green);"> </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Programmation -->
+            <div class="skill-category reveal" style="transition-delay: 0.1s;">
+                <div class="section-header">
+                    <span style="color: var(--neon-green);">{" "}</span> Programmation
+                </div>
+                <div class="lang-grid">
+                    <div class="lang-icon">C</div>
+                    <div class="lang-icon">Python</div>
+                    <div class="lang-icon">Java</div>
+                    <div class="lang-icon">JavaScript</div>
+                    <div class="lang-icon">SQL/Oracle</div>
+                </div>
+            </div>
+
+            <!-- Web & SysAdmin -->
+            <div class="skill-category reveal" style="transition-delay: 0.2s;">
+                <div class="section-header">
+                    <span style="color: #ffaa00;">⚙</span> Web & SysAdmin
+                </div>
+                <div class="sys-grid">
+                    <div class="sys-card">
+                        <strong style="color: #ffaa00;">Django</strong>
+                        <span>Backend Web</span>
+                    </div>
+                    <div class="sys-card">
+                        <strong style="color: #00ffff;">React.js</strong>
+                        <span>Frontend UI</span>
+                    </div>
+                    <div class="sys-card">
+                        <strong style="color: #fff;">Linux</strong>
+                        <span>Niveau LPIC-1</span>
+                    </div>
+                    <div class="sys-card">
+                        <strong style="color: #ccc;">Net Config</strong>
+                        <span>Routage/Sec</span>
+                    </div>
+                    <div class="sys-card">
+                        <strong style="color: #aaa;">Servers</strong>
+                        <span>FTP, IPv6</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-category reveal" style="transition-delay: 0.3s;">
+                <div class="section-header">
+                    <span style="color: #ff00ff;">🧠</span> Soft Skills (The Human Factor)
+                </div>
+                <div class="soft-grid">
+                    <div class="soft-item">Esprit analytique / logique</div>
+                    <div class="soft-item">Résolution de problèmes</div>
+                    <div class="soft-item">Travail en équipe</div>
+                    <div class="soft-item">Gestion du stress</div>
+                    <div class="soft-item">Adaptabilité / Réactivité</div>
+                    <div class="soft-item">Communication professionnelle</div>
+                    <div class="soft-item" style="grid-column: span 2; text-align: center;">Sens du service</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

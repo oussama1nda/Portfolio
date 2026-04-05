@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.CHARIF_ | INIT_CONNECTION</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: calc(100vh - 100px);
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+        }
+        .hero-image-wrapper {
+            flex: 0 0 400px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--neon-green-dim);
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.1);
+            background: #000;
+        }
+        .hero-image {
+            width: 100%;
+            display: block;
+            filter: grayscale(100%) contrast(1.2) brightness(0.8) sepia(100%) hue-rotate(70deg) saturate(300%);
+            mix-blend-mode: screen;
+            opacity: 0.8;
+            transition: all 0.5s ease;
+        }
+        .hero-image-wrapper:hover .hero-image {
+            filter: grayscale(100%) contrast(1.5) brightness(1) sepia(100%) hue-rotate(70deg) saturate(400%);
+            opacity: 1;
+        }
+        .scanner {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--neon-green);
+            box-shadow: 0 0 10px var(--neon-green), 0 0 20px var(--neon-green);
+            opacity: 0.8;
+            animation: scan-anim 4s linear infinite;
+        }
+        @keyframes scan-anim {
+            0% { top: -10px; }
+            50% { top: 100%; }
+            100% { top: -10px; }
+        }
+        .buttons {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        .hero-sub {
+            margin-top: 20px;
+            font-size: 1.1rem;
+            color: var(--neon-green);
+            min-height: 2em;
+        }
+        .terminal-block {
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid #222;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: var(--border-radius);
+            font-size: 0.95rem;
+            border-left: 2px solid var(--neon-green);
+            color: var(--text-secondary);
+        }
+        .terminal-block p {
+            margin-bottom: 10px;
+        }
+        .terminal-block p:last-child {
+            margin-bottom: 0;
+        }
+        .sys-log {
+            color: var(--neon-green-dim);
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 0.5; }
+            50% { opacity: 1; }
+            100% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">O.Charif_</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container reveal">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="sys-log">> SYSTEM READY. ESTABLISHING SECURE CONNECTION_</div>
+                <h1 class="glitch" style="font-size: 4rem; line-height: 1.1;" data-text="OUSSAMA CHARIF">OUSSAMA CHARIF</h1>
+                <h2 style="font-size: 1.5rem; margin-top: 10px; color: var(--text-primary);">RED TEAM & IA SECURITY ENGINEER</h2>
+                
+                <div class="hero-sub" id="type-sub"></div>
+                
+                <div class="terminal-block">
+                    <p style="color: var(--neon-green);">> _cat profile.txt</p>
+                    <p>Passionné par la cybersécurité offensive et défensive, avec une expérience pratique en tests d'intrusion, analyse de vulnérabilités et sécurisation des systèmes.</p>
+                    <p>Intéressé par l'intégration de l'intelligence artificielle dans la cybersécurité afin de concevoir des systèmes de défense plus intelligents.</p>
+                </div>
+
+                <div class="buttons">
+                    <a href="projects.html" class="btn">[ACCESS PORTFOLIO]</a>
+                    <a href="CV.pdf" download="Oussama_Charif_CV.pdf" class="btn">[DOWNLOAD CV .PDF]</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <img src="moi.jpeg" alt="Oussama Charif Scan" class="hero-image">
+                <div class="scanner"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                typeWriterEffect('type-sub', "> 21 years old. MIP -> DUT -> Engineering Cycle. Mission: Merge offensive security with AI.", 40);
+            }, 500);
+        });
+    </script>
+</body>
+</html>

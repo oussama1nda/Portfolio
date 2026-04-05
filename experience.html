@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.CHARIF_ | OPERATIONS_LOG (Experience)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .timeline-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            margin-top: 60px;
+            padding: 20px 0;
+        }
+
+        /* The vertical neon line */
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--neon-green);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            box-shadow: 0 0 15px var(--neon-green);
+            opacity: 0.7;
+        }
+
+        .timeline-box {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-box.left { left: 0; }
+        .timeline-box.right { left: 50%; }
+
+        /* The dots on the line */
+        .timeline-box::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: var(--bg-color);
+            border: 4px solid var(--neon-green);
+            top: 25px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 10px var(--neon-green);
+        }
+        .timeline-box.right::after {
+            left: -10px;
+        }
+
+        .content {
+            padding: 25px 30px;
+            background-color: rgba(10, 10, 10, 0.85);
+            position: relative;
+            border-radius: var(--border-radius);
+            border: 1px solid #333;
+            transition: all 0.3s;
+        }
+
+        .content::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s;
+            background: linear-gradient(90deg, transparent, rgba(57,255,20, 0.05), transparent);
+        }
+
+        .timeline-box:hover .content {
+            border-color: var(--neon-green);
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.15);
+            /* Glitch effect on hover for the box */
+            transform: translate(2px, -2px);
+        }
+        .timeline-box:hover .content::before {
+            opacity: 1;
+            /* Simple glitch overlay animation */
+            animation: glitch-flash 0.2s steps(2) infinite alternate-reverse;
+        }
+
+        @keyframes glitch-flash {
+            0% { transform: scale(1.02); filter: hue-rotate(90deg); }
+            100% { transform: scale(0.98); filter: hue-rotate(-90deg); }
+        }
+
+        .content h2 {
+            font-size: 1.4rem;
+            color: var(--text-primary);
+            margin-bottom: 5px;
+        }
+        .content h3 {
+            font-size: 1.1rem;
+            color: var(--neon-green);
+            margin-bottom: 15px;
+        }
+        .content p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            font-family: var(--font-sans);
+            margin-bottom: 10px;
+        }
+        .content ul {
+            font-family: var(--font-sans);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-left: 20px;
+            list-style-type: square;
+        }
+        .content li { margin-bottom: 5px; }
+
+        .date-label {
+            position: absolute;
+            top: 25px;
+            color: var(--neon-green);
+            font-weight: bold;
+            font-size: 1rem;
+            text-shadow: 0 0 5px var(--neon-green-dim);
+        }
+        .left .date-label { right: -120px; }
+        .right .date-label { left: -120px; }
+
+        @media screen and (max-width: 768px) {
+            .timeline-container::after { left: 31px; }
+            .timeline-box {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-box.right { left: 0%; }
+            .timeline-box.left::after, .timeline-box.right::after { left: 21px; }
+            .left .date-label, .right .date-label {
+                position: relative;
+                top: auto; left: auto; right: auto;
+                display: block;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">O.Charif_</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html" class="active">Experience</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container reveal">
+        <h1 class="glitch" data-text="OPERATIONS_LOG">OPERATIONS_LOG</h1>
+        <p style="color: var(--neon-green); margin-bottom: 10px;">> Parsing employment records...</p>
+        
+        <div class="timeline-container">
+            
+            <div class="timeline-box left reveal">
+                <div class="date-label">[Stage récent]</div>
+                <div class="content">
+                    <h2>INEOS — Cybersécurité</h2>
+                    <h3>Casablanca</h3>
+                    <p>Réalisation d'opérations Red Team dans un laboratoire virtuel. Utilisation de Metasploitable 2.</p>
+                    <p>Activités réalisées :</p>
+                    <ul>
+                        <li>Scan de vulnérabilités</li>
+                        <li>Exploitation de failles</li>
+                        <li>Analyse de sécurité des systèmes</li>
+                        <li>Compréhension des techniques d'attaque et des mécanismes de défense</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-box right reveal" style="transition-delay: 0.2s;">
+                <div class="date-label">[Stage précédent]</div>
+                <div class="content">
+                    <h2>SALAFIN — IT</h2>
+                    <h3>Casablanca</h3>
+                    <p>Développement d'un système de gestion de tickets. Amélioration du suivi des incidents internes.</p>
+                    <ul>
+                        <li>Organisation et optimisation des processus IT</li>
+                        <li>Ticket Management</li>
+                        <li>Incident Tracking</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
